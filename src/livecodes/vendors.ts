@@ -112,6 +112,10 @@ export const codeiumProviderUrl = /* @__PURE__ */ getUrl(
 
 export const codeMirrorBaseUrl = /* @__PURE__ */ getUrl('@live-codes/codemirror@0.4.7/build/');
 
+export const codemirrorLegacyModesBaseUrl = /* @__PURE__ */ getUrl(
+  '@codemirror/legacy-modes@6.5.5/mode/',
+);
+
 export const codemirrorMinimapUrl = /* @__PURE__ */ getUrl(
   '@replit/codemirror-minimap@0.5.2/dist/index.js',
 );
@@ -343,6 +347,10 @@ export const keystoneJsWasmUrl = /* @__PURE__ */ getUrl(
   '@alexaltea/keystone-js@0.9.2/dist/keystone.wasm',
 );
 
+export const latexBaseUrl = /* @__PURE__ */ getUrl('latex.js@0.13.1/dist/');
+
+export const latexUrl = /* @__PURE__ */ getUrl('latex.js@0.13.1/dist/latex.js');
+
 export const liquidJsUrl = /* @__PURE__ */ getUrl('liquidjs@10.30.0/dist/liquid.browser.min.js');
 
 export const localforageUrl = /* @__PURE__ */ getUrl('localforage@1.10.0/dist/localforage.min.js');
@@ -382,7 +390,7 @@ export const monacoBaseUrl = /* @__PURE__ */ getUrl('@live-codes/monaco-editor@0
 export const monacoEmacsUrl = /* @__PURE__ */ getUrl('monaco-emacs@0.3.0/dist/monaco-emacs.js');
 
 export const monacoLanguagesBaseUrl = /* @__PURE__ */ getUrl(
-  '@live-codes/monaco-languages@0.3.17/dist/',
+  '@live-codes/monaco-languages@0.3.18/dist/',
 );
 
 export const monacoThemesBaseUrl = /* @__PURE__ */ getUrl('monaco-themes@0.4.4/themes/');

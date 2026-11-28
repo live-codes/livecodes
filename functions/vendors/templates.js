@@ -103,5 +103,6 @@ export const starterTemplates = {
   "diagrams": "Diagrams Starter",
   "dart": "Dart Starter",
   "flutter": "Flutter Starter",
+  "latex": "LaTeX Starter",
   "typst": "Typst Starter"
 }

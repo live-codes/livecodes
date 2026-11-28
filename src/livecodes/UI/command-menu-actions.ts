@@ -359,6 +359,7 @@ export const getCommandMenuActions = ({
         'diagrams',
         'dart',
         'flutter',
+        'latex',
         'typst',
       ).map((template) => ({
         id: 'Starter template: ' + template,
