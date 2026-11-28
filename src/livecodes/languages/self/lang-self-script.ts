@@ -142,6 +142,7 @@ const ensureLoaded = (runner: Runner): Promise<void> => {
   let init = initPromise;
   if (!init) {
     selfApi.failed = false;
+    selfApi.ready = false;
     init = (async () => {
       postLoading(true);
       try {
