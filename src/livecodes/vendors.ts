@@ -520,6 +520,8 @@ export const wasmRustcBaseUrl = /* @__PURE__ */ getUrl('@live-codes/wasm-rustc@0
 
 export const scalaWasmBaseUrl = /* @__PURE__ */ getUrl('@live-codes/scala-wasm@0.1.2/');
 
+export const selfBaseUrl = /* @__PURE__ */ getUrl('@live-codes/self@0.1.0/');
+
 export const snackbarUrl = /* @__PURE__ */ getUrl('@snackbar/core@1.7.0/dist/snackbar.css');
 
 export const swiftWasmBaseUrl = /* @__PURE__ */ getUrl('@live-codes/swift-wasm@0.1.0/');

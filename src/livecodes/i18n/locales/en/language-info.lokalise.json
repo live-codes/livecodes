@@ -1260,6 +1260,18 @@
     "notes": "",
     "translation": "SCSS"
   },
+  "self.desc": {
+    "notes": "### <tag-1> ###\n<a href=\"https://selflanguage.org/\" target=\"_blank\" rel=\"noopener\" />\n\n",
+    "translation": "The <tag-1>Self</tag-1> prototype-based programming language, run in the browser by a TypeScript implementation of its interpreter. Programs print to the console."
+  },
+  "self.link": {
+    "notes": "### <tag-1> ###\n<li  />\n\n### <tag-2> ###\n<a href=\"https://selflanguage.org/\" target=\"_blank\" rel=\"noopener\" />\n\n### <tag-3> ###\n<li  />\n\n### <tag-4> ###\n<a href=\"https://github.com/russellallen/self\" target=\"_blank\" rel=\"noopener\" />\n\n### <tag-5> ###\n<li  />\n\n### <tag-6> ###\n<a href=\"https://www.npmjs.com/package/@live-codes/self\" target=\"_blank\" rel=\"noopener\" />\n\n### <tag-7> ###\n<li  />\n\n### <tag-8> ###\n<a href=\"{{DOCS_BASE_URL}}languages/self\" target=\"_blank\" rel=\"noopener\" />\n\n### <tag-9> ###\n<li  />\n\n### <tag-10> ###\n<a href=\"?template=self\" class=\"button\" target=\"_parent\" data-template=\"self\" />\n\n",
+    "translation": "<tag-1> <tag-2>Self official website</tag-2> </tag-1> <tag-3> <tag-4>Self GitHub repo</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self on npm</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes Documentation</tag-8> </tag-7> <tag-9> <tag-10>Load starter template</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "notes": "",
+    "translation": "Self"
+  },
   "solid.desc": {
     "notes": "",
     "translation": "A declarative, efficient and flexible JavaScript library for building user interfaces."

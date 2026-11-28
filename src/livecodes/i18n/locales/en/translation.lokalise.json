@@ -2908,6 +2908,10 @@
     "notes": "",
     "translation": "Scheme Starter"
   },
+  "templates.starter.self": {
+    "notes": "",
+    "translation": "Self Starter"
+  },
   "templates.starter.shadcnui": {
     "notes": "",
     "translation": "shadcn/ui Starter"

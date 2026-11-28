@@ -42,6 +42,7 @@ const templates = [
   { name: 'nim-wasm', title: 'Nim (Wasm) Starter', thumbnail: 'nim.svg' },
   { name: 'janet-wasm', title: 'Janet (Wasm) Starter', thumbnail: 'janet.png' },
   { name: 'io', title: 'Io Starter', thumbnail: 'io.svg' },
+  { name: 'self', title: 'Self Starter', thumbnail: 'self.svg' },
   { name: 'python', title: 'Python Starter', thumbnail: 'python.svg' },
   { name: 'python-wasm', title: 'Python (Wasm) Starter', thumbnail: 'python.svg' },
   { name: 'r', title: 'R Starter', thumbnail: 'r.svg' },

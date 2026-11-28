@@ -87,6 +87,7 @@ import { rubyWasmStarter } from './ruby-wasm-starter';
 import { rustWasmStarter } from './rust-wasm-starter';
 import { scalaStarter } from './scala-starter';
 import { schemeStarter } from './scheme-starter';
+import { selfStarter } from './self-starter';
 import { shadcnuiStarter } from './shadcn-ui-starter';
 import { solidStarter } from './solid-starter';
 import { sqlStarter } from './sql-starter';
@@ -151,6 +152,7 @@ export const starterTemplates = [
   odinWasmStarter,
   janetWasmStarter,
   ioStarter,
+  selfStarter,
   pythonStarter,
   pythonWasmStarter,
   rStarter,

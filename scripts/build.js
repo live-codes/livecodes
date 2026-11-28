@@ -237,6 +237,7 @@ const iifeBuild = () =>
       'languages/nim/lang-nim-wasm-script.ts',
       'languages/janet-wasm/lang-janet-wasm-script.ts',
       'languages/io/lang-io-script.ts',
+      'languages/self/lang-self-script.ts',
       'languages/fortran-wasm/lang-fortran-wasm-script.ts',
       'languages/d-wasm/lang-d-wasm-script.ts',
       'languages/crystal/lang-crystal-wasm-script.ts',

@@ -216,6 +216,7 @@ export type ScriptType =
   | 'text/nim-wasm'
   | 'text/janet-wasm'
   | 'text/io'
+  | 'text/self'
   | 'text/fortran-wasm'
   | 'text/d-wasm'
   | 'text/cobol-wasm'
