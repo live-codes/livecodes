@@ -210,6 +210,6 @@ export const starterTemplates = [
   diagramsStarter,
   dartStarter,
   flutterStarter,
-  typstStarter,
   latexStarter,
+  typstStarter,
 ];

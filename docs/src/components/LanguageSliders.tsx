@@ -34,8 +34,8 @@ export default function Sliders() {
       { name: 'mjml', title: 'MJML' },
       { name: 'diagrams', title: 'Diagrams' },
       { name: 'richtext', title: 'Rich Text' },
-      { name: 'typst', title: 'Typst' },
       { name: 'latex', title: 'LaTeX' },
+      { name: 'typst', title: 'Typst' },
     ],
     style: [
       { name: 'css', title: 'CSS' },

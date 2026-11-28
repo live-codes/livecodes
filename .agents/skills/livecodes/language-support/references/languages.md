@@ -168,8 +168,8 @@ Enabled via `processors` config:
 
 | Name  | Aliases               | Notes                  |
 | ----- | --------------------- | ---------------------- |
-| Typst | `typst`, `typ`        | Typst compiler (WASM)  |
 | LaTeX | `latex`, `tex`, `ltx` | LaTeX.js (HTML output) |
+| Typst | `typst`, `typ`        | Typst compiler (WASM)  |
 
 ### Data & Logic Languages
 

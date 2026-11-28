@@ -15,7 +15,7 @@ export const latexConfig = {
     language: 'latex',
     content: `\\documentclass{article}
 
-\\title{Hello, LaTeX!}
+\\title{Hello, \\LaTeX{}!}
 \\author{LiveCodes}
 \\date{\\today}
 
@@ -24,7 +24,7 @@ export const latexConfig = {
 
 \\section{Introduction}
 
-This is a LaTeX document running in LiveCodes. It supports \\textbf{bold text}, \\emph{italic text},
+This is a \\LaTeX{} document running in LiveCodes. It supports \\textbf{bold text}, \\emph{italic text},
 lists, links, and math.
 
 \\begin{itemize}
@@ -80,7 +80,9 @@ sent to the result page. Nothing is sent to a server.
 
 ### Version
 
-`latex.js` v0.13.1
+`latex.js` v0.13.1 (with KaTeX v0.19.1)
+
+There is no separate LaTeX release version: LaTeX.js implements LaTeX2e syntax itself.
 
 ## Limitations
 
