@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "Il linguaggio di programmazione basato su prototipi <tag-1>Self</tag-1>, eseguito nel browser da un'implementazione TypeScript del suo interprete. I programmi stampano l'output nella console."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Sito web ufficiale di Self</tag-2> </tag-1> <tag-3> <tag-4>Repository GitHub di Self</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self su npm</tag-6> </tag-5> <tag-7> <tag-8>Documentazione di LiveCodes</tag-8> </tag-7> <tag-9> <tag-10>Carica il modello di avvio</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Una libreria JavaScript dichiarativa, efficiente e flessibile per la costruzione di interfacce utente."
   },

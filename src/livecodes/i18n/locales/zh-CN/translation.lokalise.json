@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Scheme 启动模板"
   },
+  "templates.starter.self": {
+    "translation": "Self 启动模板"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui 启动模板"
   },

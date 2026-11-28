@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Démarrage Scheme"
   },
+  "templates.starter.self": {
+    "translation": "Démarrage Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "Démarrage shadcn/ui"
   },

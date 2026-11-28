@@ -1066,6 +1066,7 @@ const translation: I18nTranslation = {
       'rust-wasm': 'Starter Rust (Wasm)',
       scala: 'Starter Scala',
       scheme: 'Starter Scheme',
+      self: 'Starter Self',
       shadcnui: 'Starter shadcn/ui',
       solid: 'Starter Solid',
       sql: 'Starter SQL',

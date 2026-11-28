@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "A <tag-1>Self</tag-1> prototípus-alapú programozási nyelv, amelyet értelmezőjének TypeScript-implementációja futtat a böngészőben. A programok a konzolra írnak."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>A Self hivatalos weboldala</tag-2> </tag-1> <tag-3> <tag-4>Self GitHub-tára</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self az npm-en</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes dokumentáció</tag-8> </tag-7> <tag-9> <tag-10>Kezdő sablon betöltése</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Deklaratív, hatékony és rugalmas JavaScript könyvtár felhasználói felületek építéséhez."
   },

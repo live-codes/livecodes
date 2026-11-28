@@ -520,6 +520,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass 官方网站</2></1> <3> <4>Sass 文档</4> </3> <5> <6>SCSS 语法</6> </5> <7> <8>在 Y 分钟内学习 X，其中 X=Sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: '基于原型的编程语言 <1>Self</1>，由它的解释器的 TypeScript 实现于浏览器中运行。程序会将输出打印到控制台。',
+    link: '<1> <2>Self 官方网站</2> </1> <3> <4>Self 的 GitHub 仓库</4> </3> <5> <6>npm 上的 @live-codes/self</6> </5> <7> <8>LiveCodes 文档</8> </7> <9> <10>加载入门模板</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: '用于构建用户界面的声明式、高效且灵活的 JavaScript 库。',
     link: '<1><2>官方网站</2></1> <3><4>文档</4></3> <5> <6>LiveCodes 文档</6> </5> <7> <8>加载启动模板（TSX）</8> </7>',

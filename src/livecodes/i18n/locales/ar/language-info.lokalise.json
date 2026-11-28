@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "لغة البرمجة <tag-1>Self</tag-1> القائمة على النماذج الأولية، تُشغَّل في المتصفح بواسطة تطبيق TypeScript لمفسّرها. تطبع البرامج ناتجها في وحدة التحكم."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>الموقع الرسمي لـ Self</tag-2> </tag-1> <tag-3> <tag-4>مستودع Self على GitHub</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self على npm</tag-6> </tag-5> <tag-7> <tag-8>وثائق LiveCodes</tag-8> </tag-7> <tag-9> <tag-10>تحميل قالب البدء</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "مكتبة JavaScript تصريحية وفعالة ومرنة لبناء واجهات المستخدم."
   },

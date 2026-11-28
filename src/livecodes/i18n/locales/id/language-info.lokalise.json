@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "Bahasa pemrograman berbasis prototipe <tag-1>Self</tag-1>, dijalankan di browser oleh implementasi TypeScript dari interpreter-nya. Program mencetak output ke konsol."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Situs web resmi Self</tag-2> </tag-1> <tag-3> <tag-4>Repositori Self di GitHub</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self di npm</tag-6> </tag-5> <tag-7> <tag-8>Dokumentasi LiveCodes</tag-8> </tag-7> <tag-9> <tag-10>Muat templat awal</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Pustaka JavaScript yang deklaratif, efisien, dan fleksibel untuk membangun antarmuka pengguna."
   },

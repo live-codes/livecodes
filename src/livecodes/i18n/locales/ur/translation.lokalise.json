@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "اسکیم شروعاتی"
   },
+  "templates.starter.self": {
+    "translation": "Self شروعاتی"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui شروعاتی"
   },

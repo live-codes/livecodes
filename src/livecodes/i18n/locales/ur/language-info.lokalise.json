@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "ایس سی ایس ایس"
   },
+  "self.desc": {
+    "translation": "<tag-1>Self</tag-1> پروٹوٹائپ پر مبنی پروگرامنگ لینگویج، جو اس کے انٹرپریٹر کے TypeScript نفاذ کے ذریعے براؤزر میں چلائی جاتی ہے۔ پروگرام کنسول پر آؤٹ پٹ پرنٹ کرتے ہیں۔"
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Self آفیشل ویب سائٹ</tag-2> </tag-1> <tag-3> <tag-4>GitHub پر Self ریپوزٹری</tag-4> </tag-3> <tag-5> <tag-6>npm پر @live-codes/self</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes دستاویزی</tag-8> </tag-7> <tag-9> <tag-10>لوڈ اسٹارٹر ٹیمپلیٹ</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "صارف انٹرفیس بنانے کے لیے ایک اعلانیہ، موثر اور لچکدار جاوا اسکرپٹ لائبریری۔"
   },

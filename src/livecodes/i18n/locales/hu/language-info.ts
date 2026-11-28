@@ -528,6 +528,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass hivatalos weboldal</2> </1> <3> <4>Sass dokumentáció</4> </3> <5> <6>SCSS szintaxis</6> </5> <7> <8>Tanulj X-et Y perc alatt, ahol X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'A <1>Self</1> prototípus-alapú programozási nyelv, amelyet értelmezőjének TypeScript-implementációja futtat a böngészőben. A programok a konzolra írnak.',
+    link: '<1> <2>A Self hivatalos weboldala</2> </1> <3> <4>Self GitHub-tára</4> </3> <5> <6>@live-codes/self az npm-en</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Kezdő sablon betöltése</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'Deklaratív, hatékony és rugalmas JavaScript könyvtár felhasználói felületek építéséhez.',
     link: '<1><2>Hivatalos weboldal</2></1> <3><4>Dokumentáció</4></3> <5> <6>LiveCodes dokumentáció</6> </5> <7> <8>Kezdő sablon betöltése (TSX)</8> </7>',

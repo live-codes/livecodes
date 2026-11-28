@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "<tag-1>Self</tag-1> প্রোটোটাইপ-ভিত্তিক প্রোগ্রামিং ভাষা, যা এর ইন্টারপ্রেটারের একটি TypeScript বাস্তবায়ন দ্বারা ব্রাউজারে চালিত হয়। প্রোগ্রামগুলি কনসোলে আউটপুট প্রিন্ট করে।"
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Self অফিসিয়াল ওয়েবসাইট</tag-2> </tag-1> <tag-3> <tag-4>GitHub-এ Self রিপো</tag-4> </tag-3> <tag-5> <tag-6>npm-এ @live-codes/self</tag-6> </tag-5> <tag-7> <tag-8>লাইভকোড ডকুমেন্টেশন</tag-8> </tag-7> <tag-9> <tag-10>স্টার্টার টেমপ্লেট লোড করুন</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "ব্যবহারকারী ইন্টারফেস তৈরির জন্য একটি ঘোষণামূলক, দক্ষ এবং নমনীয় JavaScript লাইব্রেরি।"
   },

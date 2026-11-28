@@ -1065,6 +1065,7 @@ const translation: I18nTranslation = {
       'rust-wasm': 'Pemula Rust (Wasm)',
       scala: 'Pemula Scala',
       scheme: 'Pemula Scheme',
+      self: 'Pemula Self',
       shadcnui: 'Pemula shadcn/ui',
       solid: 'Pemula Solid',
       sql: 'Pemula SQL',

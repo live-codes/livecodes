@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "شروع کننده Scheme"
   },
+  "templates.starter.self": {
+    "translation": "شروع کننده Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "شروع کننده shadcn/ui"
   },
