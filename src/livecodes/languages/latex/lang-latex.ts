@@ -1,8 +1,7 @@
 import { codemirrorLegacy } from '../../editor/codemirror/utils';
 import type { LanguageSpecs } from '../../models';
-import { codemirrorLegacyModesBaseUrl, latexBaseUrl } from '../../vendors';
+import { codemirrorLegacyModesBaseUrl, latexBaseUrl, monacoLanguagesBaseUrl } from '../../vendors';
 import { runOutsideWorker } from './lang-latex-compiler';
-import { registerLatexMonaco } from './lang-latex-monaco';
 
 export const latex: LanguageSpecs = {
   name: 'latex',
@@ -16,10 +15,7 @@ export const latex: LanguageSpecs = {
   extensions: ['tex', 'latex', 'ltx'],
   editor: 'markup',
   editorSupport: {
-    monaco: {
-      language: 'latex',
-      languageSupport: registerLatexMonaco,
-    },
+    monaco: { languageSupport: monacoLanguagesBaseUrl + 'latex.js' },
     codemirror: {
       language: 'latex',
       languageSupport: async () =>

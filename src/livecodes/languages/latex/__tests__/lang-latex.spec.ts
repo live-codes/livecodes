@@ -1,7 +1,6 @@
 import type { Compiler } from '../../../models';
 import { latex } from '../lang-latex';
 import { formatLatexError } from '../lang-latex-compiler';
-import { registerLatexMonaco } from '../lang-latex-monaco';
 
 describe('latex', () => {
   const compiler = latex.compiler as Compiler;
@@ -28,35 +27,11 @@ describe('latex', () => {
   });
 
   test('uses LaTeX editor support in all editors', () => {
-    expect(latex.editorSupport?.monaco?.language).toBe('latex');
+    expect(latex.editorSupport?.monaco?.languageSupport).toEqual(
+      expect.stringMatching(/\/monaco-languages@[\d.]+\/dist\/latex\.js$/u),
+    );
     expect(latex.editorSupport?.codemirror?.language).toBe('latex');
     expect(latex.editorSupport?.codejar?.language).toBe('latex');
-  });
-});
-
-describe('latex monaco support', () => {
-  test('registers a LaTeX language with configuration and tokenizer', () => {
-    const monaco = {
-      languages: {
-        register: jest.fn(),
-        setLanguageConfiguration: jest.fn(),
-        setMonarchTokensProvider: jest.fn(),
-      },
-    };
-
-    registerLatexMonaco(monaco);
-
-    expect(monaco.languages.register).toHaveBeenCalledWith(
-      expect.objectContaining({ id: 'latex' }),
-    );
-    expect(monaco.languages.setLanguageConfiguration).toHaveBeenCalledWith(
-      'latex',
-      expect.objectContaining({ comments: { lineComment: '%' } }),
-    );
-    expect(monaco.languages.setMonarchTokensProvider).toHaveBeenCalledWith(
-      'latex',
-      expect.objectContaining({ tokenizer: expect.any(Object) }),
-    );
   });
 });
 
