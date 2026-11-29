@@ -529,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Site officiel de Sass</2> </1> <3> <4>Documentation Sass</4> </3> <5> <6>Syntaxe SCSS</6> </5> <7> <8>Apprenez X en Y minutes, où X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'Le langage de programmation à prototypes <1>Self</1>, exécuté dans le navigateur par une implémentation TypeScript de son interpréteur. Les programmes affichent leur sortie dans la console.',
+    link: '<1> <2>Site officiel de Self</2> </1> <3> <4>Dépôt GitHub de Self</4> </3> <5> <6>@live-codes/self sur npm</6> </5> <7> <8>Documentation LiveCodes</8> </7> <9> <10>Charger un modèle de démarrage</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: "Une bibliothèque JavaScript déclarative, efficace et flexible pour la construction d'interfaces utilisateur.",
     link: '<1><2>Site officiel</2></1> <3><4>Documentation</4></3> <5> <6>Documentation LiveCodes</6> </5> <7> <8>Charger le modèle de démarrage (TSX)</8> </7>',

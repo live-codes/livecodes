@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Starter Scheme"
   },
+  "templates.starter.self": {
+    "translation": "Starter Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "Starter shadcn/ui"
   },

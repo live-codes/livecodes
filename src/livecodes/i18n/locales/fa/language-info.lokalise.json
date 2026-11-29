@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "زبان برنامه‌نویسی مبتنی بر نمونه اولیه <tag-1>Self</tag-1>، که در مرورگر توسط پیاده‌سازی TypeScript مفسر آن اجرا می‌شود. برنامه‌ها خروجی خود را در کنسول چاپ می‌کنند."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>وب‌سایت رسمی Self</tag-2> </tag-1> <tag-3> <tag-4>مخزن Self در GitHub</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self در npm</tag-6> </tag-5> <tag-7> <tag-8>مستندات LiveCodes</tag-8> </tag-7> <tag-9> <tag-10>بارگیری قالب شروع</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "یک کتابخانه جاوااسکریپت اعلامی، کارآمد و انعطاف‌پذیر برای ساخت رابط‌های کاربری."
   },

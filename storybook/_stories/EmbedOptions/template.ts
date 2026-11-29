@@ -44,6 +44,7 @@ const storyDef: StoryDef = {
   NimWasm: { props: { template: 'nim-wasm' } },
   JanetWasm: { props: { template: 'janet-wasm' } },
   Io: { props: { template: 'io' } },
+  Self: { props: { template: 'self' } },
   Python: { props: { template: 'python' } },
   PythonWasm: { props: { template: 'python-wasm' } },
   R: { props: { template: 'r' } },

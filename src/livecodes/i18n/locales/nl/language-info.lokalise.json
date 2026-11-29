@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "De op prototypes gebaseerde programmeertaal <tag-1>Self</tag-1>, in de browser uitgevoerd door een TypeScript-implementatie van zijn interpreter. Programma's schrijven hun uitvoer naar de console."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Officiële website van Self</tag-2> </tag-1> <tag-3> <tag-4>Self GitHub-repository</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self op npm</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes-documentatie</tag-8> </tag-7> <tag-9> <tag-10>Startersjabloon laden</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Een declaratieve, efficiënte en flexibele JavaScript-bibliotheek voor het bouwen van gebruikersinterfaces."
   },

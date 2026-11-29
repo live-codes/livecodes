@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "<tag-1>Self</tag-1> prototip tabanlı programlama dili, yorumlayıcısının bir TypeScript uygulaması tarafından tarayıcıda çalıştırılır. Programlar çıktılarını konsola yazdırır."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Self resmi web sitesi</tag-2> </tag-1> <tag-3> <tag-4>Self GitHub deposu</tag-4> </tag-3> <tag-5> <tag-6>npm'de @live-codes/self</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes Belgeleri</tag-8> </tag-7> <tag-9> <tag-10>Başlangıç şablonunu yükle</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Kullanıcı arayüzleri oluşturmak için bildirimsel, verimli ve esnek bir JavaScript kütüphanesi."
   },

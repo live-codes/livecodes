@@ -1073,6 +1073,7 @@ const translation = {
       'rust-wasm': 'Rust (Wasm) Starter',
       scala: 'Scala Starter',
       scheme: 'Scheme Starter',
+      self: 'Self Starter',
       shadcnui: 'shadcn/ui Starter',
       solid: 'Solid Starter',
       sql: 'SQL Starter',

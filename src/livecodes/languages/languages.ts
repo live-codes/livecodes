@@ -95,6 +95,7 @@ import { rustWasm } from './rust-wasm';
 import { scalaWasm } from './scala-wasm';
 import { scheme } from './scheme';
 import { sass, scss } from './scss';
+import { self } from './self';
 import { solid, solidTsx } from './solid';
 import { sql } from './sql';
 import { stencil } from './stencil';
@@ -184,6 +185,7 @@ export const languages: LanguageSpecs[] = [
   odinWasm,
   janetWasm,
   io,
+  self,
   python,
   pythonWasm,
   r,

@@ -1063,6 +1063,7 @@ const translation: I18nTranslation = {
       'rust-wasm': 'Rust（Wasm）启动模板',
       scala: 'Scala 启动模板',
       scheme: 'Scheme 启动模板',
+      self: 'Self 启动模板',
       shadcnui: 'shadcn/ui 启动模板',
       solid: 'Solid 启动模板',
       sql: 'SQL 启动模板',

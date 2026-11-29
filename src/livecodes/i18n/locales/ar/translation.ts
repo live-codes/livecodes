@@ -1065,6 +1065,7 @@ const translation: I18nTranslation = {
       'rust-wasm': 'قالب Rust (Wasm)',
       scala: 'قالب Scala',
       scheme: 'قالب Scheme',
+      self: 'قالب Self',
       shadcnui: 'قالب shadcn/ui',
       solid: 'قالب Solid',
       sql: 'قالب SQL',

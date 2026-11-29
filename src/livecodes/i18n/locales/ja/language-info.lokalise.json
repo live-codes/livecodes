@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "プロトタイプベースのプログラミング言語 <tag-1>Self</tag-1> です。そのインタープリターの TypeScript 実装によってブラウザ内で実行されます。プログラムはコンソールに出力します。"
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Self 公式サイト</tag-2> </tag-1> <tag-3> <tag-4>Self の GitHub リポジトリ</tag-4> </tag-3> <tag-5> <tag-6>npm の @live-codes/self</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes ドキュメント</tag-8> </tag-7> <tag-9> <tag-10>スターターテンプレートの読み込み</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "ユーザーインターフェースを構築するための宣言的、効率的、柔軟なJavaScriptライブラリ。"
   },

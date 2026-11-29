@@ -529,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Situs web resmi Sass</2> </1> <3> <4>Dokumentasi Sass</4> </3> <5> <6>Sintaks SCSS</6> </5> <7> <8>Pelajari X dalam Y menit, dengan X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'Bahasa pemrograman berbasis prototipe <1>Self</1>, dijalankan di browser oleh implementasi TypeScript dari interpreter-nya. Program mencetak output ke konsol.',
+    link: '<1> <2>Situs web resmi Self</2> </1> <3> <4>Repositori Self di GitHub</4> </3> <5> <6>@live-codes/self di npm</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat templat awal</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'Pustaka JavaScript yang deklaratif, efisien, dan fleksibel untuk membangun antarmuka pengguna.',
     link: '<1><2>Situs web resmi</2></1> <3><4>Dokumentasi</4></3> <5> <6>Dokumentasi LiveCodes</6> </5> <7> <8>Muat template pemula (TSX)</8> </7>',

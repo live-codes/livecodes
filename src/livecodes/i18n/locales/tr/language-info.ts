@@ -529,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass resmi web sitesi</2> </1> <3> <4>Sass dokümantasyonu</4> </3> <5> <6>SCSS sözdizimi</6> </5> <7> <8>Y Dakikada X Öğrenin, X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: '<1>Self</1> prototip tabanlı programlama dili, yorumlayıcısının bir TypeScript uygulaması tarafından tarayıcıda çalıştırılır. Programlar çıktılarını konsola yazdırır.',
+    link: "<1> <2>Self resmi web sitesi</2> </1> <3> <4>Self GitHub deposu</4> </3> <5> <6>npm'de @live-codes/self</6> </5> <7> <8>LiveCodes Belgeleri</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>",
+    name: 'Self',
+  },
   solid: {
     desc: 'Kullanıcı arayüzleri oluşturmak için bildirimsel, verimli ve esnek bir JavaScript kütüphanesi.',
     link: '<1><2>Resmi web sitesi</2></1> <3><4>Dokümantasyon</4></3> <5> <6>LiveCodes Dokümantasyonu</6> </5> <7> <8>Başlangıç şablonunu yükle (TSX)</8> </7>',

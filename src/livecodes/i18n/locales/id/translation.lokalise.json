@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Pemula Scheme"
   },
+  "templates.starter.self": {
+    "translation": "Pemula Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "Pemula shadcn/ui"
   },

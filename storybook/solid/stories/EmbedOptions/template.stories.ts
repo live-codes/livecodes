@@ -57,6 +57,7 @@ export const Nim = livecodesStory({ template: 'nim' });
 export const NimWasm = livecodesStory({ template: 'nim-wasm' });
 export const JanetWasm = livecodesStory({ template: 'janet-wasm' });
 export const Io = livecodesStory({ template: 'io' });
+export const Self = livecodesStory({ template: 'self' });
 export const Python = livecodesStory({ template: 'python' });
 export const PythonWasm = livecodesStory({ template: 'python-wasm' });
 export const R = livecodesStory({ template: 'r' });

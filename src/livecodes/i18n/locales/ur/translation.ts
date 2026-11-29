@@ -1065,6 +1065,7 @@ const translation: I18nTranslation = {
       'rust-wasm': 'راست (واسم) شروعاتی',
       scala: 'اسکالا شروعاتی',
       scheme: 'اسکیم شروعاتی',
+      self: 'Self شروعاتی',
       shadcnui: 'shadcn/ui شروعاتی',
       solid: 'سالڈ شروعاتی',
       sql: 'ایس کیو ایل شروعاتی',

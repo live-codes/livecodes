@@ -936,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "基于原型的编程语言 <tag-1>Self</tag-1>，由它的解释器的 TypeScript 实现于浏览器中运行。程序会将输出打印到控制台。"
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Self 官方网站</tag-2> </tag-1> <tag-3> <tag-4>Self 的 GitHub 仓库</tag-4> </tag-3> <tag-5> <tag-6>npm 上的 @live-codes/self</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes 文档</tag-8> </tag-7> <tag-9> <tag-10>加载入门模板</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "用于构建用户界面的声明式、高效且灵活的 JavaScript 库。"
   },

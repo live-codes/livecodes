@@ -298,6 +298,7 @@ export const getCommandMenuActions = ({
         'nim-wasm',
         'janet-wasm',
         'io',
+        'self',
         'python',
         'python-wasm',
         'r',

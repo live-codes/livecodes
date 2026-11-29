@@ -2178,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Scheme Başlangıç"
   },
+  "templates.starter.self": {
+    "translation": "Self Başlangıç"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui Başlangıç"
   },
