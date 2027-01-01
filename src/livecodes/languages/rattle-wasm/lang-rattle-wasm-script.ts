@@ -87,6 +87,7 @@ window.livecodes.rattleWasm ??= {} as RattleWasmApi;
 const rattleWasm = window.livecodes.rattleWasm;
 const evaluation = (rattleWasm.evaluation ?? 0) + 1;
 rattleWasm.evaluation = evaluation;
+const isCurrent = () => rattleWasm.evaluation === evaluation;
 rattleWasm.ready = false;
 rattleWasm.failed = false;
 
@@ -96,7 +97,7 @@ const report = (
   error: string | null,
   exitCode: number | null,
 ): RunResult => {
-  if (rattleWasm.evaluation !== evaluation) {
+  if (!isCurrent()) {
     return { input, output, error, exitCode };
   }
   rattleWasm.input = input;
@@ -140,7 +141,6 @@ const ensureLoaded = (runner: Runner<WorkerResult>): Promise<void> => {
       }
     })().catch((error: Error) => {
       rattleWasm.init = null;
-      rattleWasm.failed = true;
       throw error;
     });
     init.catch(() => undefined);
@@ -173,6 +173,9 @@ rattleWasm.run = async (input?: string) => {
   try {
     await ensureLoaded(runner);
   } catch (error) {
+    if (isCurrent()) {
+      rattleWasm.failed = true;
+    }
     return report(stdin, null, `Error: ${getErrorMessage(error)}`, 1);
   }
 
