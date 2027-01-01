@@ -321,6 +321,7 @@ export const getCommandMenuActions = ({
         'erlang-wasm',
         'v-wasm',
         'rust-wasm',
+        'rattle-wasm',
         'scala',
         'swift-wasm',
         'zig-wasm',

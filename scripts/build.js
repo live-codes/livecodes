@@ -285,6 +285,7 @@ const iifeBuild = () =>
       'languages/riot/lang-riot-compiler.ts',
       'languages/ruby-wasm/lang-ruby-wasm-script.ts',
       'languages/rust-wasm/lang-rust-wasm-script.ts',
+      'languages/rattle-wasm/lang-rattle-wasm-script.ts',
       'languages/scss/lang-scss-compiler.ts',
       'languages/solid/lang-solid-compiler.ts',
       'languages/sql/lang-sql-compiler.ts',

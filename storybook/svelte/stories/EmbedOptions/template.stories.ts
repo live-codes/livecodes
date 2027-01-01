@@ -84,6 +84,7 @@ export const VWasm = livecodesStory({ template: 'v-wasm' });
 export const ElixirWasm = livecodesStory({ template: 'elixir-wasm' });
 export const ErlangWasm = livecodesStory({ template: 'erlang-wasm' });
 export const RustWasm = livecodesStory({ template: 'rust-wasm' });
+export const RattleWasm = livecodesStory({ template: 'rattle-wasm' });
 export const Scala = livecodesStory({ template: 'scala' });
 export const Kotlin = livecodesStory({ template: 'kotlin' });
 export const SwiftWasm = livecodesStory({ template: 'swift-wasm' });

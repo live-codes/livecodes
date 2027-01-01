@@ -462,6 +462,11 @@ const languageInfo = {
     link: '<1> <2>R project official website</2> </1> <3> <4>The R Manuals</4> </3> <5> <6>R for Data Science (2e)</6> </5> <7> <8>WebR documentation</8> </7> <9> <10>Learn X in Y minutes, where X=R</10> </9> <11> <12>LiveCodes Documentations</12> </11> <13> <14>Load starter template</14> </13>',
     name: 'R',
   },
+  rattleWasm: {
+    desc: '<1>Rattle</1> is a Rust-like language with contracts and proofs. Its compiler front end and <2>rattle-wasm</2> are compiled to WebAssembly and run entirely in the browser. Proofs are not checked. This is an unofficial community build, not affiliated with or endorsed by Anthropic.',
+    link: '<1> <2>Rattle GitHub repo</2> </1> <3> <4>A guide to Rattle</4> </3> <5> <6>rattle-wasm GitHub repo</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
+    name: 'Rattle (Wasm)',
+  },
   react: {
     desc: 'React Compiler is a build-time only tool that automatically optimizes React apps.',
     link: '<1> <2>React official website</2> </1> <3> <4>React Compiler</4> </3> <5> <6>LiveCodes Documentations</6> </5> <7> <8>Load starter template</8> </7>',

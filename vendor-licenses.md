@@ -268,6 +268,10 @@ quill-better-table: [MIT License](https://github.com/soccerloway/quill-better-ta
 
 quill-html-edit-button: [MIT License](https://github.com/benwinding/quill-html-edit-button/blob/b98789f8369bd13def5ca54d37066c1b3e0b80a3/LICENSE)
 
+Rattle (compiler and standard library): [Apache License 2.0](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE)
+
+rattle-wasm: [Apache License 2.0](https://github.com/mikamika06/rattle-wasm/blob/326cdfa994067198ba9ccaf5f1ad300c3e30e6a4/LICENSE)
+
 require.js: [MIT License](https://github.com/marella/require.js/blob/e88122fb11fdd10fb649dd8999723d34074ed647/LICENSE)
 
 @live-codes/ocaml: [LGPL-2.1-or-later with OCaml linking exception](https://github.com/live-codes/browser-ocaml/blob/main/packages/ocaml/LICENSE)
