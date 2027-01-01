@@ -47,7 +47,7 @@ fn main() {
 The code is compiled and run in a web worker. The following helpers are available in the browser global `livecodes.rattleWasm` object:
 
 - `livecodes.rattleWasm.input`: The standard input passed to the program.
-- `livecodes.rattleWasm.loaded`: A promise that resolves when the compiler is loaded and the program has run once. If the script editor is empty, it resolves without loading the compiler.
+- `livecodes.rattleWasm.loaded`: A promise that resolves when the compiler is loaded and the program has run once. If the code, including any hidden content, is empty, it resolves without loading the compiler.
 - `livecodes.rattleWasm.output`: The program's standard output.
 - `livecodes.rattleWasm.error`: The compiler diagnostics if the code failed to compile, or the program's standard error (for example, a panic message).
 - `livecodes.rattleWasm.exitCode`: The program's exit code.
