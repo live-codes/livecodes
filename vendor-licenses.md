@@ -268,6 +268,10 @@ quill-better-table: [MIT License](https://github.com/soccerloway/quill-better-ta
 
 quill-html-edit-button: [MIT License](https://github.com/benwinding/quill-html-edit-button/blob/b98789f8369bd13def5ca54d37066c1b3e0b80a3/LICENSE)
 
+Rattle (compiler and standard library): [Apache License 2.0](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE)
+
+rattle-wasm: [Apache License 2.0](https://github.com/mikamika06/rattle-wasm/blob/326cdfa994067198ba9ccaf5f1ad300c3e30e6a4/LICENSE)
+
 require.js: [MIT License](https://github.com/marella/require.js/blob/e88122fb11fdd10fb649dd8999723d34074ed647/LICENSE)
 
 @live-codes/ocaml: [LGPL-2.1-or-later with OCaml linking exception](https://github.com/live-codes/browser-ocaml/blob/main/packages/ocaml/LICENSE)
@@ -277,10 +281,6 @@ ReScript: [License](https://github.com/rescript-lang/rescript-compiler/blob/d932
 ReScript/React: [MIT License](https://github.com/rescript-lang/rescript-react/blob/c3017ec4bbce5847c3b2da8d2d536450a3e2fd6d/LICENSE)
 
 reset.css: [The Unlicense](https://github.com/shannonmoeller/reset-css/blob/d4b2236cb260016e8f57d532a602b4e58acf6f03/license)
-
-Rattle (compiler and standard library): [Apache License 2.0](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE)
-
-rattle-wasm: [Apache License 2.0](https://github.com/mikamika06/rattle-wasm/blob/326cdfa994067198ba9ccaf5f1ad300c3e30e6a4/LICENSE)
 
 Riot: [MIT License](https://github.com/riot/riot/blob/2b08ebf8c7fa3f338d24b7320ee7f18c36b7ae74/LICENSE.txt)
 

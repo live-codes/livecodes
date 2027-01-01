@@ -8,7 +8,7 @@ export const rattleWasmStarter: Template = {
   activeEditor: 'script',
   markup: {
     language: 'html',
-    content: `
+    content: String.raw`
 <div class="container">
   <h1>Hello, <span id="name">World</span>!</h1>
   <img class="logo" alt="logo" src="{{ __livecodes_baseUrl__ }}assets/templates/rattle.svg" />
@@ -22,21 +22,25 @@ export const rattleWasmStarter: Template = {
   addEventListener('load', async () => {
     const button = document.querySelector("#counter-button");
 
-    await livecodes.rattleWasm.loaded;
-
-    update(livecodes.rattleWasm.output);
-
     button.onclick = async () => {
       button.disabled = true;
       const { output } = await livecodes.rattleWasm.run(window.count);
       update(output);
     };
 
+    try {
+      await livecodes.rattleWasm.loaded;
+      update(livecodes.rattleWasm.output);
+    } catch {
+      button.innerText = "Retry";
+      button.disabled = false;
+    }
+
     function update(output) {
       const counter = document.querySelector("#counter");
       const name = document.querySelector("#name");
 
-      const [title, count] = (output || '').split('\\n');
+      const [title, count] = (output || '').split('\n');
 
       if (!isNaN(Number(count))) {
         window.count = count;

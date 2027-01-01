@@ -34,6 +34,7 @@ interface RattleWasmApi {
   exitCode: number | null;
   loaded: Promise<void>;
   init: Promise<void> | null;
+  evaluation?: number;
   runner?: Runner<WorkerResult>;
   settings?: Record<string, RattleWasmSettings>;
   run: (input?: string) => Promise<RunResult>;
@@ -84,6 +85,8 @@ const reportLoading = createLoadingReporter();
 window.livecodes.rattleWasm ??= {} as RattleWasmApi;
 
 const rattleWasm = window.livecodes.rattleWasm;
+const evaluation = (rattleWasm.evaluation ?? 0) + 1;
+rattleWasm.evaluation = evaluation;
 rattleWasm.ready = false;
 rattleWasm.failed = false;
 
@@ -93,6 +96,9 @@ const report = (
   error: string | null,
   exitCode: number | null,
 ): RunResult => {
+  if (rattleWasm.evaluation !== evaluation) {
+    return { input, output, error, exitCode };
+  }
   rattleWasm.input = input;
   rattleWasm.output = output;
   rattleWasm.error = error;

@@ -5,7 +5,7 @@ import { codeMirrorBaseUrl, monacoLanguagesBaseUrl } from '../../vendors';
 
 const getSettingsScript = (config: Config) => {
   const settings = getLanguageCustomSettings('rattle-wasm', config);
-  const serialized = JSON.stringify(settings).replace(/</g, '\\u003c');
+  const serialized = JSON.stringify(settings).replaceAll('<', String.raw`\u003c`);
   return `window.livecodes = window.livecodes || {};
 window.livecodes.rattleWasm = window.livecodes.rattleWasm || {};
 window.livecodes.rattleWasm.settings = { "rattle-wasm": ${serialized} };`;

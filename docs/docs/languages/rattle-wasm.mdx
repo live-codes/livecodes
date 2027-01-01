@@ -47,7 +47,7 @@ fn main() {
 The code is compiled and run in a web worker. The following helpers are available in the browser global `livecodes.rattleWasm` object:
 
 - `livecodes.rattleWasm.input`: The standard input passed to the program.
-- `livecodes.rattleWasm.loaded`: A promise that resolves when the compiler is loaded and the program has run once.
+- `livecodes.rattleWasm.loaded`: A promise that resolves when the compiler is loaded and the program has run once. If the script editor is empty, it resolves without loading the compiler.
 - `livecodes.rattleWasm.output`: The program's standard output.
 - `livecodes.rattleWasm.error`: The compiler diagnostics if the code failed to compile, or the program's standard error (for example, a panic message).
 - `livecodes.rattleWasm.exitCode`: The program's exit code.
@@ -81,13 +81,13 @@ Rattle source: `3237c149` (library hash `178810e5606b0129`)
 
 ## Custom Settings
 
-[Custom settings](../advanced/custom-settings.mdx) added to the property `rattle-wasm` are passed as a JSON object to the compiler. Please check the [documentation](../advanced/custom-settings.mdx) for full reference.
+The program can be configured using [custom settings](../advanced/custom-settings.mdx) added to the property `rattle-wasm`:
 
-Please note that custom settings should be valid JSON (i.e. functions are not allowed).
+| Property | Type       | Description                                   |
+| -------- | ---------- | --------------------------------------------- |
+| `args`   | `string[]` | Command-line arguments passed to the program. |
 
-`args` is passed to the program as its command-line arguments.
-
-**Example:**
+Other properties are ignored.
 
 ```json title="Custom Settings"
 {
