@@ -77,6 +77,7 @@ import { prologStarter } from './prolog-starter';
 import { pythonStarter } from './python-starter';
 import { pythonWasmStarter } from './python-wasm-starter';
 import { rStarter } from './r-starter';
+import { rattleWasmStarter } from './rattle-wasm-starter';
 import { reactNativeStarter } from './react-native-starter';
 import { reactStarter } from './react-starter';
 import { reasonStarter } from './reason-starter';
@@ -173,6 +174,7 @@ export const starterTemplates = [
   erlangWasmStarter,
   vWasmStarter,
   rustWasmStarter,
+  rattleWasmStarter,
   scalaStarter,
   swiftWasmStarter,
   zigWasmStarter,

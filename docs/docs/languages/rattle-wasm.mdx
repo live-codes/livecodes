@@ -1,0 +1,137 @@
+# Rattle (Wasm)
+
+[Rattle](https://github.com/anthropics/rattle) is a Rust-like language whose contracts and proofs are written in AnTT, a proof assistant. It has structs, enums, pattern matching, generics, traits and closures, and a Rust dialect (`#![dialect(Rust)]`) that accepts code without contracts.
+
+In LiveCodes, Rattle is compiled and run entirely in the browser. The Rattle compiler's front end (the steps that compile, without the optimizer, the prover or AnTT) is compiled to WebAssembly by [rattle-wasm](https://github.com/mikamika06/rattle-wasm), a community WebAssembly backend for Rattle. It turns the program into Rattle's mid-level IR, and rattle-wasm, also running in the browser, turns that into a WebAssembly module that runs in a web worker. Nothing runs on a server.
+
+:::info
+
+This is an unofficial community build. It is not affiliated with or endorsed by Anthropic.
+
+:::
+
+## Usage
+
+Demo:
+
+import LiveCodes from '../../src/components/LiveCodes.tsx';
+
+export const rattleConfig = {
+  mode: 'simple',
+  activeEditor: 'script',
+  script: {
+    language: 'rattle-wasm',
+    content: `#![dialect(Rust)]\n
+fn normalize(word: &str) -> String {
+    word.chars()
+        .filter(|c| c.is_alphabetic())
+        .collect::<String>()
+        .to_lowercase()
+}\n
+fn main() {
+    let text = "The cat and the hat. THE END!";
+    let mut words: Vec<String> = text.split(' ').map(normalize).collect();
+    words.sort();
+    words.dedup();
+    println!("{} distinct words: {:?}", words.len(), words);
+}
+`,
+  },
+  tools: { status: 'full' },
+};
+
+<LiveCodes config={rattleConfig}></LiveCodes>
+
+### Communication with JavaScript
+
+The code is compiled and run in a web worker. The following helpers are available in the browser global `livecodes.rattleWasm` object:
+
+- `livecodes.rattleWasm.input`: The standard input passed to the program.
+- `livecodes.rattleWasm.loaded`: A promise that resolves when the compiler is loaded and the program has run once.
+- `livecodes.rattleWasm.output`: The program's standard output.
+- `livecodes.rattleWasm.error`: The compiler diagnostics if the code failed to compile, or the program's standard error (for example, a panic message).
+- `livecodes.rattleWasm.exitCode`: The program's exit code.
+- `livecodes.rattleWasm.run`: A function that compiles and runs the code with new input. It takes a string as input and returns a promise that resolves with an object containing `output`, `error` and `exitCode`.
+
+Example:
+
+<LiveCodes template="rattle-wasm" params={{ activeEditor: 'markup' }} height="80vh"></LiveCodes>
+
+## Language Info
+
+### Name
+
+`rattle-wasm`
+
+### Aliases and Extensions
+
+`rattle`, `rt`, `wasm.rt`
+
+### Editor
+
+`script`
+
+## Compiler
+
+The Rattle compiler's front end and [rattle-wasm](https://github.com/mikamika06/rattle-wasm), both compiled to WebAssembly. The compiler and the standard library (`core`, `alloc`, `std` and their dependencies) are loaded from [rattle-browser](https://github.com/mikamika06/rattle-browser), about 17 MB before compression.
+
+### Version
+
+Rattle source: `3237c149` (library hash `178810e5606b0129`)
+
+## Custom Settings
+
+[Custom settings](../advanced/custom-settings.mdx) added to the property `rattle-wasm` are passed as a JSON object to the compiler. Please check the [documentation](../advanced/custom-settings.mdx) for full reference.
+
+Please note that custom settings should be valid JSON (i.e. functions are not allowed).
+
+`args` is passed to the program as its command-line arguments.
+
+**Example:**
+
+```json title="Custom Settings"
+{
+  "rattle-wasm": {
+    "args": ["--flag", "value"]
+  }
+}
+```
+
+## Live Reload
+
+By default, new code changes are sent to the result page for re-evaluation without a full page reload, avoiding the need to load the compiler again. This behavior can be disabled by adding the code comment `// __livecodes_reload__` to the code, which forces a full page reload.
+
+This comment can be added in the `hiddenContent` property of the editor for embedded playgrounds.
+
+## Limitations
+
+- Proofs are not checked, as with `rattle build --unproved`. The prover needs a crate's `specs/` and `proofs/` folders, and a program here is a single file, so contracts (`requires`, `ensures`) are accepted but nothing proves them. The Rust dialect needs no contracts: the demo and the starter template above also get a verdict from the official toolchain (`rattle-run --proved`).
+- The program is a single crate (`main.rt`) that may use the standard library crates; other crates cannot be added.
+- No threads: the result page is not cross-origin isolated, so a program that spawns threads reports an error instead of running.
+- The program is given an empty in-memory filesystem and no network.
+- Standard input is passed in full before the program starts; it cannot be read interactively.
+- A program that runs for more than 60 seconds is stopped.
+
+## Example Usage
+
+```rust
+#![dialect(Rust)]
+
+fn main() {
+    println!("hello from Rattle, compiled in your browser");
+
+    for n in 1..=5 {
+        println!("{} squared is {}", n, n * n);
+    }
+}
+```
+
+## Starter Template
+
+https://livecodes.io/?template=rattle-wasm
+
+## Links
+
+- [Rattle GitHub repo](https://github.com/anthropics/rattle)
+- [A guide to Rattle](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md)
+- [rattle-wasm GitHub repo](https://github.com/mikamika06/rattle-wasm)

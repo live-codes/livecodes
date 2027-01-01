@@ -278,6 +278,10 @@ ReScript/React: [MIT License](https://github.com/rescript-lang/rescript-react/bl
 
 reset.css: [The Unlicense](https://github.com/shannonmoeller/reset-css/blob/d4b2236cb260016e8f57d532a602b4e58acf6f03/license)
 
+Rattle (compiler and standard library): [Apache License 2.0](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE)
+
+rattle-wasm: [Apache License 2.0](https://github.com/mikamika06/rattle-wasm/blob/326cdfa994067198ba9ccaf5f1ad300c3e30e6a4/LICENSE)
+
 Riot: [MIT License](https://github.com/riot/riot/blob/2b08ebf8c7fa3f338d24b7320ee7f18c36b7ae74/LICENSE.txt)
 
 Roslyn: [MIT License](https://github.com/dotnet/roslyn/blob/8d2c75f24c88ea99a01a8579ecb67e303d566670/License.txt)

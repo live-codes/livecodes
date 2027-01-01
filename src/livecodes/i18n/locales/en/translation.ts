@@ -1063,6 +1063,7 @@ const translation = {
       python: 'Python Starter',
       'python-wasm': 'Python (Wasm) Starter',
       r: 'R Starter',
+      'rattle-wasm': 'Rattle (Wasm) Starter',
       react: 'React Starter',
       'react-native': 'React Native Starter',
       reason: 'Reason Starter',

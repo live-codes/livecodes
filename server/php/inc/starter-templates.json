@@ -65,6 +65,7 @@
   "erlang-wasm": "Erlang Starter",
   "v-wasm": "V Starter",
   "rust-wasm": "Rust (Wasm) Starter",
+  "rattle-wasm": "Rattle (Wasm) Starter",
   "scala": "Scala Starter",
   "swift-wasm": "Swift (Wasm) Starter",
   "zig-wasm": "Zig (Wasm) Starter",

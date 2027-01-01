@@ -351,6 +351,30 @@ test.describe('Starter Templates from UI', () => {
     await expect(getResult().locator('text=You clicked')).toHaveText('You clicked 3 times.');
   });
 
+  test('rattle-wasm Starter', async ({ page, getTestUrl }) => {
+    test.slow();
+
+    await page.goto(getTestUrl());
+
+    const { app, getResult, waitForResultUpdate } = await getLoadedApp(page);
+
+    await app.click('[aria-label="Project"]');
+    await app.click('text=New');
+    await app.click('text=Rattle (Wasm) Starter');
+
+    await waitForEditorFocus(app);
+    await waitForResultUpdate();
+
+    await expect(getResult().locator('#counter-button')).toBeEnabled({ timeout: 180_000 });
+
+    await getResult().click('text=Click me');
+    await getResult().click('text=Click me');
+    await getResult().click('text=Click me');
+
+    await expect(getResult().locator('h1')).toHaveText('Hello, Rattle!');
+    await expect(getResult().locator('text=You clicked')).toHaveText('You clicked 3 times.');
+  });
+
   test('scala Starter', async ({ page, getTestUrl }) => {
     // the compiler and the standard library are downloaded on the first run
     test.slow();
@@ -1542,6 +1566,26 @@ test.describe('Starter Templates from URL', () => {
     await getResult().click('text=Click me');
 
     await expect(getResult().locator('h1')).toHaveText('Hello, Self!');
+    await expect(getResult().locator('text=You clicked')).toHaveText('You clicked 3 times.');
+  });
+
+  test('rattle-wasm Starter (in URL)', async ({ page, getTestUrl }) => {
+    test.slow();
+
+    await page.goto(getTestUrl({ template: 'rattle-wasm' }));
+
+    const { app, getResult, waitForResultUpdate } = await getLoadedApp(page);
+
+    await waitForEditorFocus(app);
+    await waitForResultUpdate();
+
+    await expect(getResult().locator('#counter-button')).toBeEnabled({ timeout: 180_000 });
+
+    await getResult().click('text=Click me');
+    await getResult().click('text=Click me');
+    await getResult().click('text=Click me');
+
+    await expect(getResult().locator('h1')).toHaveText('Hello, Rattle!');
     await expect(getResult().locator('text=You clicked')).toHaveText('You clicked 3 times.');
   });
 

@@ -2868,6 +2868,10 @@
     "notes": "",
     "translation": "R Starter"
   },
+  "templates.starter.rattle-wasm": {
+    "notes": "",
+    "translation": "Rattle (Wasm) Starter"
+  },
   "templates.starter.react": {
     "notes": "",
     "translation": "React Starter"

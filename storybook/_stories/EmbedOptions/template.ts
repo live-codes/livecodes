@@ -66,6 +66,7 @@ const storyDef: StoryDef = {
   ElixirWasm: { props: { template: 'elixir-wasm' } },
   ErlangWasm: { props: { template: 'erlang-wasm' } },
   RustWasm: { props: { template: 'rust-wasm' } },
+  RattleWasm: { props: { template: 'rattle-wasm' } },
   Scala: { props: { template: 'scala' } },
   Kotlin: { props: { template: 'kotlin' } },
   SwiftWasm: { props: { template: 'swift-wasm' } },

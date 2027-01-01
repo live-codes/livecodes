@@ -83,6 +83,7 @@ import { pug } from './pug';
 import { python } from './python';
 import { pythonWasm } from './python-wasm';
 import { r } from './r';
+import { rattleWasm } from './rattle-wasm';
 import { react, reactTsx } from './react';
 import { reactNative, reactNativeTsx } from './react-native';
 import { reason } from './reason';
@@ -206,6 +207,7 @@ export const languages: LanguageSpecs[] = [
   flutter,
   cobolWasm,
   rustWasm,
+  rattleWasm,
   scalaWasm,
   swiftWasm,
   zigWasm,

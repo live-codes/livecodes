@@ -485,6 +485,8 @@ export const quillBetterTableBaseUrl = /* @__PURE__ */ getUrl('quill-better-tabl
 
 export const requireUrl = /* @__PURE__ */ getUrl('requirejs@2.3.6/require.js');
 
+export const rattleWasmBaseUrl = /* @__PURE__ */ getUrl('gh:mikamika06/rattle-browser@v0.1.0/');
+
 export const reasonCompilerUrl = /* @__PURE__ */ getUrl(
   'https://cdn.rescript-lang.org/v9.1.2/compiler.js',
 );
